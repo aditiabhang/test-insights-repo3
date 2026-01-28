@@ -1,0 +1,6 @@
+{
+  "name": "repo3",
+  "dependencies": {
+    "typescript": "5.1.0"
+  }
+}
